@@ -1,0 +1,11 @@
+title: Ironwood TPUs and Axion VMs for AI Workloads
+source: Google Cloud
+url: https://cloud.google.com/blog/products/compute/ironwood-tpus-and-new-axion-based-vms-for-your-ai-workloads
+date: 2025-11-06
+company: Google
+
+Google Cloud announced the general availability of Ironwood TPUs and new Axion-based virtual machines for AI workloads. The announcement positions Ironwood TPUs as infrastructure for inference-heavy AI applications and highlights Google Cloud’s broader compute offerings for customers building AI systems.
+
+This source reinforces the shift from AI experimentation to production deployment. Companies need infrastructure that can support training, inference, serving, and application workloads efficiently. Google Cloud presents its TPU and VM offerings as part of a complete AI infrastructure stack.
+
+For the RAG assistant, this article is useful because it adds another perspective on cloud AI infrastructure. It shows how cloud providers compete not only with software services but also with specialized chips, virtual machines, and integrated AI platforms.

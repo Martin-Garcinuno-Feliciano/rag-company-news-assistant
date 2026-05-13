@@ -1,0 +1,11 @@
+title: Ironwood: The First Google TPU for the Age of Inference
+source: Google
+url: https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/ironwood-tpu-age-of-inference/
+date: 2025-04-09
+company: Google
+
+Google introduced Ironwood, its seventh-generation Tensor Processing Unit. Google describes Ironwood as its most performant and scalable custom AI accelerator to date and the first TPU designed specifically for inference. The announcement frames Ironwood as infrastructure for the age of generative AI inference.
+
+The article is important because it shows that AI infrastructure is not only about GPUs. Google continues to develop custom chips for AI workloads, especially inference at scale. As generative AI products become widely used, inference can become one of the largest sources of compute demand.
+
+For this RAG project, the article helps compare infrastructure strategies across companies. NVIDIA focuses on GPU-based AI factory platforms, while Google invests in custom TPUs integrated with Google Cloud and its internal AI workloads.

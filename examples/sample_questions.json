@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What are the main AI-related themes across the articles?",
+    "top_k": 5
+  },
+  {
+    "question": "Which companies are mentioned in relation to AI infrastructure?",
+    "top_k": 5
+  },
+  {
+    "question": "What risks or challenges are mentioned in the articles?",
+    "top_k": 5
+  }
+]

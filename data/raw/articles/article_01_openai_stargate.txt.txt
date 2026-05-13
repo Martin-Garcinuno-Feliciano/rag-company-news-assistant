@@ -1,0 +1,11 @@
+title: Announcing the Stargate Project
+source: OpenAI
+url: https://openai.com/index/announcing-the-stargate-project/
+date: 2025-01-21
+company: OpenAI
+
+OpenAI announced the Stargate Project, a new company focused on building AI infrastructure in the United States. The project is intended to invest up to $500 billion over four years, with an initial $100 billion deployment beginning immediately. The announcement frames AI infrastructure as strategically important for U.S. leadership in artificial intelligence, job creation, and economic growth.
+
+The project involves major technology and capital partners including OpenAI, SoftBank, Oracle, and MGX. The focus is on building large-scale compute infrastructure needed to train and serve advanced AI models. The announcement emphasizes that frontier AI development depends not only on model research but also on large-scale data centers, compute capacity, energy access, and hardware deployment.
+
+For a company news intelligence system, this source is relevant because it highlights the scale of investment required for advanced AI, the role of strategic partnerships, and the growing link between AI capability and infrastructure buildout.

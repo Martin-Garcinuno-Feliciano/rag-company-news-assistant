@@ -1,0 +1,11 @@
+title: Introducing OpenAI for Countries
+source: OpenAI
+url: https://openai.com/global-affairs/openai-for-countries/
+date: 2025-05-07
+company: OpenAI
+
+OpenAI introduced OpenAI for Countries, an initiative focused on helping countries build AI capabilities and infrastructure. The announcement connects this effort to the Stargate project, which OpenAI describes as a major AI infrastructure investment in the United States. OpenAI states that the first Stargate supercomputing campus is underway in Abilene, Texas, with more sites planned.
+
+The initiative reflects a broader trend toward sovereign AI, where governments and regions seek local AI infrastructure, local deployment capacity, and national AI strategies. OpenAI presents the program as a way to support countries that want to use AI for public services, economic development, and national competitiveness.
+
+This source is useful for the RAG assistant because it shows that AI infrastructure is not only a company-level issue. It is also becoming a geopolitical and economic development topic, involving governments, data centers, cloud providers, and AI model companies.

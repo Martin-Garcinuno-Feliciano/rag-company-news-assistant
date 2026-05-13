@@ -1,0 +1,11 @@
+title: Microsoft at NVIDIA GTC: Azure AI Infrastructure and NVIDIA Systems
+source: Microsoft
+url: https://blogs.microsoft.com/blog/2026/03/16/microsoft-at-nvidia-gtc-new-solutions-for-microsoft-foundry-azure-ai-infrastructure-and-physical-ai/
+date: 2026-03-16
+company: Microsoft
+
+Microsoft described new AI infrastructure work connected to NVIDIA systems, Microsoft Foundry, Azure AI infrastructure, and physical AI. The company states that its infrastructure approach is designed to bring next-generation NVIDIA systems into Azure datacenters that support power, cooling, networking, and rapid generational upgrades.
+
+This source shows that cloud providers are designing AI infrastructure for fast hardware refresh cycles. As NVIDIA releases new systems, cloud platforms such as Azure need datacenters that can support changing power and cooling requirements, high-speed networking, and dense AI clusters.
+
+For the RAG assistant, this article is relevant because it connects cloud infrastructure, NVIDIA hardware, and enterprise AI deployment. It also supports the theme that AI infrastructure is becoming a vertically integrated stack involving chips, datacenters, cloud services, model platforms, and developer tools.

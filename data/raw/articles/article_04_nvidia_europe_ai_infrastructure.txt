@@ -1,0 +1,11 @@
+title: Europe Builds AI Infrastructure With NVIDIA
+source: NVIDIA
+url: https://investor.nvidia.com/news/press-release-details/2025/Europe-Builds-AI-Infrastructure-With-NVIDIA-to-Fuel-Regions-Next-Industrial-Transformation/default.aspx
+date: 2025-06-11
+company: NVIDIA
+
+NVIDIA announced partnerships and infrastructure initiatives focused on expanding AI capabilities in Europe. One highlighted example is Mistral AI working with NVIDIA to build an end-to-end cloud platform in France using 18,000 NVIDIA Grace Blackwell systems in the first phase, with plans to expand across multiple sites in 2026.
+
+The announcement frames AI infrastructure as a foundation for Europe’s next industrial transformation. It emphasizes the role of regional AI infrastructure, local cloud platforms, and optimized AI models. It also reflects the growing importance of digital sovereignty, where regions want control over compute capacity, data, and AI deployment.
+
+For the RAG assistant, this article is relevant because it connects AI infrastructure with regional competitiveness, sovereignty, and industrial strategy. It also shows how NVIDIA partners with model companies and governments to expand its infrastructure ecosystem.

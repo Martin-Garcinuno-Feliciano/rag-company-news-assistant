@@ -1,0 +1,11 @@
+title: NVIDIA Blackwell Ultra AI Factory Platform
+source: NVIDIA
+url: https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Blackwell-Ultra-AI-Factory-Platform-Paves-Way-for-Age-of-AI-Reasoning/default.aspx
+date: 2025-03-18
+company: NVIDIA
+
+NVIDIA announced Blackwell Ultra, an evolution of its Blackwell AI factory platform. The company describes the platform as designed for the age of AI reasoning, where models use more compute during inference to improve accuracy and support more advanced tasks. NVIDIA links Blackwell Ultra to workloads such as AI reasoning, agentic AI, and physical AI.
+
+The announcement is important because it shows that AI infrastructure demand is shifting beyond training. Inference, test-time scaling, and reasoning workloads are becoming major drivers of compute demand. This means AI infrastructure must support both large-scale model training and increasingly expensive model serving.
+
+For the RAG project, this source helps explain NVIDIA’s strategic position in AI infrastructure. NVIDIA is not only selling chips; it is promoting full AI factory platforms that combine GPUs, networking, systems, and software for large-scale AI deployment.
